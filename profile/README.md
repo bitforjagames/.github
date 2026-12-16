@@ -2,7 +2,7 @@
 
 # Bitforja
 
-Estúdio independente brasileiro de jogos 2D e 3D, feitos na Godot.
+Estúdio independente brasileiro de jogos 2D e 3D.
 
 Cada jogo nasce de um protótipo que precisa ser divertido antes de ficar bonito.
 
